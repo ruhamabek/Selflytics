@@ -1,0 +1,3 @@
+{
+  "extends": "@Selflytics/config/tsconfig.base.json"
+}
