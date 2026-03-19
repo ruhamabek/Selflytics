@@ -1,3 +1,3 @@
 {
-  "extends": "@Selflytics/config/tsconfig.base.json"
+	"extends": "@Selflytics/config/tsconfig.base.json"
 }

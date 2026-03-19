@@ -1,26 +1,26 @@
 {
-  "name": "@Selflytics/api",
-  "type": "module",
-  "exports": {
-    ".": {
-      "default": "./src/index.ts"
-    },
-    "./*": {
-      "default": "./src/*.ts"
-    }
-  },
-  "scripts": {},
-  "dependencies": {
-    "@Selflytics/auth": "workspace:*",
-    "@Selflytics/db": "workspace:*",
-    "@Selflytics/env": "workspace:*",
-    "@trpc/client": "catalog:",
-    "@trpc/server": "catalog:",
-    "dotenv": "catalog:",
-    "zod": "catalog:"
-  },
-  "devDependencies": {
-    "@Selflytics/config": "workspace:*",
-    "typescript": "^5"
-  }
+	"name": "@Selflytics/api",
+	"type": "module",
+	"exports": {
+		".": {
+			"default": "./src/index.ts"
+		},
+		"./*": {
+			"default": "./src/*.ts"
+		}
+	},
+	"scripts": {},
+	"dependencies": {
+		"@Selflytics/auth": "workspace:*",
+		"@Selflytics/db": "workspace:*",
+		"@Selflytics/env": "workspace:*",
+		"@trpc/client": "catalog:",
+		"@trpc/server": "catalog:",
+		"dotenv": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@Selflytics/config": "workspace:*",
+		"typescript": "^5"
+	}
 }
